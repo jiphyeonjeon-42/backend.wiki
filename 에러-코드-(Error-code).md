@@ -20,7 +20,7 @@
 |108| EXPIRATION_TOKEN |토큰이 만료되었을 경우|
 |109| TOKEN_NOT_VALID |토큰이 유효하지 않을때|
 |110| NON_AFFECTED |UPDATE 실패|
-|111| ANOTHER_ACCOUNT_AUTHENTICATED |다른 계정에 이미 42 intra가 연동되어 있는 경우 </br> (105번은 이미 인증된 회원인 경우이고 111번은 42 계정을 다른 계정에 또 연결하는 경우)|
+|111| ANOTHER_ACCOUNT_AUTHENTICATED |다른 계정에 이미 42 intra가 연동되어 있는 경우 <br/> (105번은 이미 인증된 회원인 경우이고 111번은 42 계정을 다른 계정에 또 연결하는 경우)|
 |112| ACCESS_DENIED |42 API 사용에 대해 동의를 하지 않았을 경우|
 
 ---
@@ -86,7 +86,7 @@
 
 ---
 
-# (600번대)
+# UNAUTHORIZED (600번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
 |0| UNAUTHORIZED | UNAUTHORIZED |
