@@ -1,9 +1,11 @@
 # Common Error Code (0번대)
 |Error Code|Constant Name|Description|
-|----------|-------------|-----------|
+|:----------:|:-------------|:-----------|
 |0| UNKNOWN_ERROR |unknown error|
 |1| QUERY_EXECUTION_FAILED |executeQuery SQL 에러|
 |2| INVALID_INPUT |유효하지 않은 인자 (req , param, body에 잘못된 인자가 들어왔을 때)|
+
+---
 
 # Auth Error Code (100번대)
 |Error Code|Constant Name|Description|
@@ -20,3 +22,74 @@
 |110| NON_AFFECTED |UPDATE 실패|
 |111| ANOTHER_ACCOUNT_AUTHENTICATED |다른 계정에 이미 42 intra가 연동되어 있는 경우 </br> (105번은 이미 인증된 회원인 경우이고 111번은 42 계정을 다른 계정에 또 연결하는 경우)|
 |112| ACCESS_DENIED |42 API 사용에 대해 동의를 하지 않았을 경우|
+
+---
+
+# User Error Code (200번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|203| EMAIL_OVERLAP |email 중복. (이미 있는 email 로 가입)|
+|204| NICKNAME_OVERLAP |nickname 중복. (이미 있는 nickname 입력)|
+|205| INVALIDATE_PASSWORD |잘못된 password 형식|
+|206| INVALID_ROLE |유효하지 않은 role 값입니다.|
+|207| SLACK_OVERLAP |슬랙 ID가 중복|
+|208| INTRA_AUTHENTICATE_SUCCESS |42 인증 완료 ( 에러 메세지는 아닌데, 인증 완료시 Front한테 상태값을 전달해서 메세지를 띄우기 위한 코드 입니다 )|
+
+---
+
+# Books Error Code (300번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|301| SLACKID_OVERLAP |슬랙 ID가 중복됨|
+|302| NO_ISBN |네이버 Open API에서 ISBN검색 결과가 없음|
+|303| ISBN_SEARCH_FAILED |네이버 Open API에서 ISBN검색 자체가 실패함|
+|304| NO_BOOK_INFO_ID |book_info table에 존재하지 않는 ID를 조회하려고 함|
+|305| CALL_SIGN_OVERLAP |등록하려는 callSign는 이미 있는 callSign임|
+|306| INVALID_CALL_SIGN |유효하지 않는 callsign|
+|307| NO_BOOK_ID |없는 BOOK_ID를 조회하려고 함|
+|308| FAIL_CREATE_BOOK_BY_UNEXPECTED |  |
+|309| INVALID_CATEGORY_ID |  |
+|310| ISBN_SEARCH_FAILED_IN_NAVER |  |
+|311| INVALID_PUBDATE_FORNAT |  |
+
+
+---
+
+# Lendings Error Code (400번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|401| NO_USER_ID | 유저 없음 |
+|402| NO_PERMISSION | 권환 없음 |
+|403| LENDING_OVERLOAD |2권 이상 대출|
+|404| LENDING_OVERDUE |연체 중|
+|405| ON_LENDING |대출 중|
+|406| ON_RESERVATION |예약된 책|
+|407| LOST_BOOK |분실된 책|
+|408| DAMAGED_BOOK |파손된 책|
+|410| NONEXISTENT_LENDING |존재하지 않는 대출|
+|411| ALREADY_RETURNED |이미 반납 처리된 대출|
+
+---
+
+# Reservation Error Code (500번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|501| INVALID_INFO_ID |book_info_id가 유효하지 않음|
+|502| AT_PENALTY |대출 제한 중|
+|503| NOT_LENDED |대출 가능|
+|504| ALREADY_RESERVED |이미 예약 중|
+|505| ALREADY_LENDED |이미 대출 중|
+|506| MORE_THAN_TWO_RESERVATIONS |두 개 이상 예약 중|
+|507| NO_MATCHING_USER |해당 유저 아님|
+|508| RESERVATION_NOT_EXIST |예약 ID 존재하지 않음|
+|509| NOT_RESERVED |예약 상태가 아님|
+
+---
+
+# (600번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|0| UNAUTHORIZED | UNAUTHORIZED |
+
+
+---
