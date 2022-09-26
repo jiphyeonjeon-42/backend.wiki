@@ -89,9 +89,9 @@
 # Likes (600번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
-|601| INVALIDINFOID    | bookInfoId가 유효하지 않음 |
-|602| ALREADYLIKED     | 좋아요 데이터가 이미 존재함   |
-|603| NONEXISTENTLIKED | bookInfoId가 유효하지 않음 |
+|601| INVALID_INFO_ID    | bookInfoId가 유효하지 않음 |
+|602| ALREADY_LIKED      | 좋아요 데이터가 이미 존재함   |
+|603| NONEXISTENT_LIKED  | bookInfoId가 유효하지 않음 |
 
 ---
 
