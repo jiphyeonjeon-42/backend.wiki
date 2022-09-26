@@ -40,17 +40,17 @@
 # Books Error Code (300번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
-|301| SLACKID_OVERLAP |슬랙 ID가 중복됨|
-|302| NO_ISBN |네이버 Open API에서 ISBN검색 결과가 없음|
-|303| ISBN_SEARCH_FAILED |네이버 Open API에서 ISBN검색 자체가 실패함|
-|304| NO_BOOK_INFO_ID |book_info table에 존재하지 않는 ID를 조회하려고 함|
+|301| SLACKID_OVERLAP | 슬랙 ID가 중복됨 |
+|302| NO_ISBN | 네이버 Open API에서 ISBN검색 결과가 없음 |
+|303| ISBN_SEARCH_FAILED | 국립중앙 도서관 API에서 ISBN 검색이 실패 |
+|304| NO_BOOK_INFO_ID | book_info table에 존재하지 않는 ID를 조회하려고 함 |
 |305| CALL_SIGN_OVERLAP |등록하려는 callSign는 이미 있는 callSign임|
 |306| INVALID_CALL_SIGN |유효하지 않는 callsign|
 |307| NO_BOOK_ID |없는 BOOK_ID를 조회하려고 함|
-|308| FAIL_CREATE_BOOK_BY_UNEXPECTED |  |
-|309| INVALID_CATEGORY_ID |  |
-|310| ISBN_SEARCH_FAILED_IN_NAVER |  |
-|311| INVALID_PUBDATE_FORNAT |  |
+|308| FAIL_CREATE_BOOK_BY_UNEXPECTED | 예상치 못한 에러로 책 정보 insert에 실패함 |
+|309| INVALID_CATEGORY_ID | 보내준 카테고리 ID에 해당하는 callsign을 찾을 수 없음 |
+|310| ISBN_SEARCH_FAILED_IN_NAVER | 네이버 Open API에서 ISBN검색 자체가 실패함 |
+|311| INVALID_PUBDATE_FORNAT | 입력한 pubdate가 알맞은 형식이 아님. 기대하는 형식 "20220807" |
 
 
 ---
