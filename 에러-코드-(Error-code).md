@@ -86,7 +86,16 @@
 
 ---
 
-# UNAUTHORIZED (600번대)
+# Likes (600번대)
+|Error Code|Constant Name|Description|
+|:----------:|:-------------|:-----------|
+|601| INVALIDINFOID    | bookInfoId가 유효하지 않음 |
+|602| ALREADYLIKED     | 좋아요 데이터가 이미 존재함   |
+|603| NONEXISTENTLIKED | bookInfoId가 유효하지 않음 |
+
+---
+
+# UNAUTHORIZED (700번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
 |0| UNAUTHORIZED | UNAUTHORIZED |
