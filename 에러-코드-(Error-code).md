@@ -51,7 +51,8 @@
 |309| INVALID_CATEGORY_ID | 보내준 카테고리 ID에 해당하는 callsign을 찾을 수 없음 |
 |310| ISBN_SEARCH_FAILED_IN_NAVER | 네이버 Open API에서 ISBN검색 자체가 실패함 |
 |311| INVALID_PUBDATE_FORNAT | 입력한 pubdate가 알맞은 형식이 아님. 기대하는 형식 "20220807" |
-
+|312| FAIL_PATCH_BOOK_BY_UNEXPECTED | 예상치 못한 에러로 bookInfo patch 가 실패함 |
+|313| NO_BOOK_INFO_DATA | 입력한 data가 없음(적어도 하나의 데이터는 필수) |
 
 ---
 
