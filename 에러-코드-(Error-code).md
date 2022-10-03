@@ -99,7 +99,7 @@
 # history (700번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
-||
+|700| UNAUTHORIZED | 사서권한이 없는 사람이 모든 대출/반납 기록을 조회하려고함 |
 
 
 ---
