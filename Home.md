@@ -1,4 +1,4 @@
-# Jiphyeonjeon 42
+# Jiphyeonjeon 42 WIKI
 ## [git flow 전략](https://github.com/jiphyeonjeon-42/backend/wiki/gitflow-%EC%A0%84%EB%9E%B5)
 
 ## [Error Codes](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code))
