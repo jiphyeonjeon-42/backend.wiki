@@ -96,10 +96,10 @@
 
 ---
 
-# UNAUTHORIZED (700번대)
+# history (700번대)
 |Error Code|Constant Name|Description|
 |:----------:|:-------------|:-----------|
-|0| UNAUTHORIZED | UNAUTHORIZED |
+||
 
 
 ---
