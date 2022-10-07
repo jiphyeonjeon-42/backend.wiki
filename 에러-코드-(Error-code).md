@@ -110,6 +110,6 @@
 |800| INVALID_INPUT_REVIEWS | 유효하지 않은 양식의 reviewsId |
 |801| UNAUTHORIZED_REVIEWS | reviews를 수정/삭제할 권한이 없음 |
 |804| NOT_FOUND_REVIEWS | 존재하지 않는 reviewsId |
-
+|810| INVALID_QUERY_PARAMETER_SORT | 유효하지 않은 양식의 sort |
 
 ---
