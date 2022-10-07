@@ -18,7 +18,7 @@
 7. [history (700번대)
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#history-700%EB%B2%88%EB%8C%80)
 7. [reviews (800번대)
-](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#reviews-700%EB%B2%88%EB%8C%80)
+](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#reviews-800%EB%B2%88%EB%8C%80)
 ##
 ## [코딩 컨벤션](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ---
