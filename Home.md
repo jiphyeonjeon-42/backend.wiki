@@ -1,5 +1,4 @@
 # Jiphyeonjeon 42 WIKI
-## [git flow 전략](https://github.com/jiphyeonjeon-42/backend/wiki/gitflow-%EC%A0%84%EB%9E%B5)
 
 ## [Error Codes](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code))
 0. [Common Error Code (0번대)](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#common-error-code-0%EB%B2%88%EB%8C%80)
@@ -21,7 +20,25 @@
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#reviews-800%EB%B2%88%EB%8C%80)
 ##
 ## [commit 규칙](https://github.com/jiphyeonjeon-42/backend/wiki/commit-%EA%B7%9C%EC%B9%99-&-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98#1-commit%EC%9D%98-%EA%B8%B0%EC%A4%80)
+1. commit의 기준
+2. commit의 타입
+3. commit 예시
+##
 ## [코딩 컨벤션](https://github.com/jiphyeonjeon-42/backend/wiki/commit-%EA%B7%9C%EC%B9%99-&-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98#4%EB%84%A4%EC%9D%B4%EB%B0%8D)
+4. 네이밍
+5. ts파일의 import
+
+##
+
+## [git flow 전략](https://github.com/jiphyeonjeon-42/backend/wiki/gitflow-%EC%A0%84%EB%9E%B5)
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ---
 
 # 전체 로드맵
