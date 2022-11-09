@@ -20,7 +20,8 @@
 7. [reviews (800번대)
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#reviews-800%EB%B2%88%EB%8C%80)
 ##
-## [코딩 컨벤션](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+## [commit 규칙](https://github.com/jiphyeonjeon-42/backend/wiki/commit-%EA%B7%9C%EC%B9%99-&-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98#1-commit%EC%9D%98-%EA%B8%B0%EC%A4%80)
+## [코딩 컨벤션](https://github.com/jiphyeonjeon-42/backend/wiki/commit-%EA%B7%9C%EC%B9%99-&-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98#4%EB%84%A4%EC%9D%B4%EB%B0%8D)
 ---
 
 # 전체 로드맵
