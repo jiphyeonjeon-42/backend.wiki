@@ -111,6 +111,7 @@
 |800| INVALID_INPUT_REVIEWS | 유효하지 않은 양식의 reviews |
 |801| UNAUTHORIZED_REVIEWS | reviews를 수정/삭제할 권한이 없음 |
 |804| NOT_FOUND_REVIEWS | 존재하지 않는 reviewsId |
+|805| DISABLED_REVIEWS | Disabled 된 review |
 |810| INVALID_INPUT_REVIEWS_ID | 유효하지 않은 양식의 reviewsId |
 |811| INVALID_INPUT_REVIEWS_CONTENT | 유효하지 않은 양식의 reviews content |
 
