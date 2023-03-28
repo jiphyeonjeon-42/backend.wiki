@@ -122,6 +122,7 @@
 |:----------:|:-------------|:-----------|
 |900| INVALID_INPUT_TAGS | 유효하지 않은 양식의 tags |
 |901| UNAUTHORIZED_TAGS | tags를 수정/삭제할 권한이 없음 |
+|902| ALREADY_EXISTING_TAGS | 이미 존재하는 내용의 태그 |
 |904| NOT_FOUND_TAGS | 존재하지 않는 tagId |
 |910| INVALID_INPUT_TAG_ID | 유효하지 않은 양식의 tagId |
 
