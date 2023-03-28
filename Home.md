@@ -16,8 +16,10 @@
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#likes-600%EB%B2%88%EB%8C%80)
 7. [history (700번대)
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#history-700%EB%B2%88%EB%8C%80)
-7. [reviews (800번대)
+8. [reviews (800번대)
 ](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#reviews-800%EB%B2%88%EB%8C%80)
+9. [tags (900번대)
+](https://github.com/jiphyeonjeon-42/backend/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-(Error-code)#tags-900%EB%B2%88%EB%8C%80)
 ##
 ## [commit 규칙](https://github.com/jiphyeonjeon-42/backend/wiki/commit-%EA%B7%9C%EC%B9%99-&-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98#1-commit%EC%9D%98-%EA%B8%B0%EC%A4%80)
 1. commit의 기준
